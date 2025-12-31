@@ -1,0 +1,11 @@
+[server]
+# Bỏ qua việc theo dõi thư mục database
+folderWatchBlacklist = ["chroma_db_v2"]
+
+[theme]
+base = "light"
+primaryColor = "#4A90E2"    # Màu xanh dương dịu (cho nút bấm, thanh trượt)
+backgroundColor = "#FFFFFF" # Màu nền chính (Trắng tinh khôi)
+secondaryBackgroundColor = "#F0F2F6" # Màu nền phụ (Sidebar, input box)
+textColor = "#31333F"       # Màu chữ (Xám đậm, đỡ mỏi mắt hơn đen tuyền)
+font = "sans serif"

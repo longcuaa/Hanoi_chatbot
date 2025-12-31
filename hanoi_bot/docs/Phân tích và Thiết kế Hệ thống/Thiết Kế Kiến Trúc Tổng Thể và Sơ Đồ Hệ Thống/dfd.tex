@@ -1,0 +1,28 @@
+$$\begin{tikzpicture}[node distance=3.5cm, auto]
+% Data Stores
+\node[draw, double, minimum width=3cm, minimum height=1cm] (VectorDB) {Cơ Sở Dữ Liệu (ChromaDB)};
+
+% Processes
+\node[draw, circle, minimum size=2cm, above right=1.5cm and 2cm of VectorDB] (P1) {P1. Xử lý Dữ liệu Nạp (Ingestion)};
+\node[draw, circle, minimum size=2cm, above left=1.5cm and 2cm of VectorDB] (P2) {P2. Chuẩn bị Truy vấn (Query Prep)};
+\node[draw, circle, minimum size=2cm, above=2cm of P1, xshift=-1cm] (P3) {P3. Tạo Câu Trả Lời (Gemini API)};
+
+% External/Interface
+\node[draw, rectangle, minimum width=2cm, minimum height=1cm, left=4cm of P2] (User) {Người Dùng};
+\node[draw, rectangle, minimum width=2cm, minimum height=1cm, right=4cm of P1] (ExternalData) {Nguồn Dữ Liệu Thô};
+
+% Data Flows
+% P1: Data Ingestion
+\draw[->] (ExternalData) -- (P1) node[midway, above] {Tài Liệu Thô};
+\draw[->] (P1) -- (VectorDB) node[midway, right] {Vector/Tài Liệu};
+
+% P2: Query Preparation
+\draw[->] (User) -- (P2) node[midway, above] {Câu Hỏi Gốc};
+\draw[->] (P2) -- (VectorDB) node[midway, below] {Vector Câu Hỏi};
+\draw[->] (VectorDB) -- (P2) node[midway, below] {Context/Tài Liệu Liên Quan};
+
+% P3: Response Generation
+\draw[->] (P2) -- (P3) node[midway, above] {Prompt Gồm Context & Câu Hỏi};
+\draw[->] (P3) -- (User) node[midway, right] {Câu Trả Lời Cuối Cùng};
+\node[align=center, draw, rectangle, dashed, minimum width=8cm, minimum height=10cm, fit=(P1) (P2) (P3), label={[align=center, anchor=south, yshift=-0.5cm]north: **Gemini API** (LLM) & **LangChain** (Orchestrator)}] {};
+\end{tikzpicture}$$

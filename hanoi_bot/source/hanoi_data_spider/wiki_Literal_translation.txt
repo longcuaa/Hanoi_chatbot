@@ -1,0 +1,111 @@
+Word-for-word translation of a text
+Not to be confused with Literary translation or Loan translation.
+Part of a series onTranslation
+Types
+Legal
+Literary
+Bible
+Quran
+Kural
+Linguistic validation
+Medical
+Regulatory
+Technical
+Interpretation
+Cultural
+Word-for-word
+Sense-for-sense
+Homophonic
+Theory
+Translation studies
+Skopos theory
+Translation project
+Translation criticism
+Equivalence
+Contrastive linguistics
+Polysystem theory
+Technologies
+CAT
+Machine translation
+Mobile translation
+Translation management system
+Dubbing
+Subtitling
+Pre-editing
+Postediting
+Multimedia translation
+Localization
+Dub
+Glocalization
+Internationalization
+Language
+Software
+Website
+Video game
+Institutional
+Associations
+Awards
+Organizations
+Schools
+Related topics
+Untranslatability
+Transcription
+Transliteration
+Video relay service (VRS)
+Telephone interpreting
+Language barrier
+Fan translation (of video games)
+Fansub
+Fandub
+Scanlation
+Journalistic translation
+Books and magazines on translation
+Bible translations by language
+Translated books
+List of most translated works
+Translators
+Kural translations by language
+vte
+Literal translation, direct translation, or word-for-word translation, or word-by-word translation, or word-to-word translation is the translation of a text done by translating each word separately without analysing how the words are used together in a phrase or sentence.
+In translation theory, another term for literal translation is metaphrase (as opposed to paraphrase for an analogous translation). It is to be distinguished from an interpretation (done, for example, by an interpreter).
+Literal translation leads to mistranslation of idioms, which can be a serious problem for machine translation.
+Translation studies
+Usage
+The term "literal translation" often appeared in the titles of 19th-century English translations of the classical Bible and other texts.
+Cribs
+Word-for-word translations ("cribs", "ponies", or "trots") are sometimes prepared for writers who are translating a work written in a language they do not know. For example, Robert Pinsky is reported to have used a literal translation in preparing his translation of Dante's Inferno (1994), as he does not know Italian. Similarly, Richard Pevear worked from literal translations provided by his wife, Larissa Volokhonsky, in their translations of several Russian novels.[citation needed]
+Poetry to prose
+Literal translation can also denote a translation that represents the precise meaning of the original text but does not attempt to convey its style, beauty, or poetry. There is, however, a great deal of difference between a literal translation of a poetic work and a prose translation. A literal translation of poetry may be in prose rather than verse but also be error-free. Charles Singleton's 1975 translation of the Divine Comedy is regarded as a prose translation.
+Bad practice
+This section possibly contains original research. Please improve it by verifying the claims made and adding inline citations. Statements consisting only of original research should be removed. (November 2025) (Learn how and when to remove this message)
+Examples
+Example of broken English and German directly translated from French
+The literal translation of the German phrase "Ich habe Hunger" into English is "I have hunger". This is not typical phrasing used in English, even though its meaning might be clear enough to be understood. A more meaningful (but no longer literal) translation of the phrase would be "I am hungry".
+Literal translations in which individual components within words or compounds are translated to create new lexical items in the target language (a process also known as "loan translation") are called calques.[citation needed]
+The literal translation of the Italian sentence, "So che questo non va bene" is "[I] know that this not [it] goes well", which has English words but Italian grammar, making it difficult to understand. A more accurate translation is "I know that this is not good".
+Machine translation
+Early machine translations (as of 1962 at least) were notorious for this type of translation, as they simply employed a database of words and their translations. Later attempts utilized common phrases, which resulted in better grammatical structure and the capture of idioms, but with many words left in the original language. For translating synthetic languages, a morphosyntactic analyzer and synthesizer are required.
+The best systems today use a combination of the above technologies and apply algorithms to correct the "natural" sound of the translation. In the end, though, professional translation firms that employ machine translation use it as a tool to create a rough translation that is then tweaked by a human, professional translator.
+Douglas Hofstadter gave an example of a failure of machine translation: the English sentence "In their house, everything comes in pairs. There's his car and her car, his towels and her towels, and his library and hers." might be translated into French as "Dans leur maison, tout vient en paires. Il y a sa voiture et sa voiture, ses serviettes et ses serviettes, sa bibliothèque et les siennes." That does not make sense because it does not distinguish between "his" car and "hers".
+Pidgins
+Often, first-generation immigrants create something of a literal translation in how they speak their parents' native language. This results in a mix of the two languages that is something of a pidgin. Many such mixes have specific names, e.g., Spanglish or Denglisch. For example, American children of German immigrants are heard using "rockingstool" from the German word Schaukelstuhl instead of "rocking chair".[citation needed]
+Translator's humor
+Literal translation of idioms is a source of translators' jokes. One such joke, often told about machine translation, translates "The spirit is willing, but the flesh is weak" (an allusion to Mark 14:38) into Russian and then back into English, getting "The vodka is good, but the meat is rotten". This is not an actual machine-translation error, but rather a joke which dates back to 1956 or 1958. Another joke in the genre transforms "out of sight, out of mind" to "blind idiot" or "invisible idiot".
+See also
+All your base are belong to us – Internet meme from a video game stemming from literal translation
+Dynamic and formal equivalence – Two dissimilar translation approaches
+Literal Standard Version – Modern English translation of the Bible
+Semantic translation
+Transliteration
+Young's Literal Translation – 1862 translation of the Bible into English
+English as She Is Spoke
+References
+^ "LITERAL | meaning in the Cambridge English Dictionary". dictionary.cambridge.org. Archived from the original on 11 November 2020. Retrieved 21 September 2019.
+^ Lu, Wei; Fang, Hong (April 2012). Reconsidering Peter Newmark's Theory on Literal Translation (PDF) (Thesis). Finland: Academy Publications. ISSN 1799-2591. Retrieved 18 July 2025.
+^ "Multilingual LLM Translation: Evaluating Cultural Nuance in Generative AI". Appen. 18 June 2025. Retrieved 18 July 2025.
+^ a b c Hutchins, John (June 1995). ""The whisky was invisible", or Persistent myths of MT" (PDF). MT News International (11): 17–18. Archived from the original on 3 January 2021. Retrieved 16 February 2022.
+^ Vargas-Sierra, Chelo; Candel-Mora, Miguel Angel; et al. (Procedia) (October 2013). An Analysis of Research Production in Corpus Linguistics Applied to Translation. ResearchGate (Thesis). Elsevier. Retrieved 18 July 2025.
+^ Reicher, Vartina (August 2019). Literal translation: A study with several translation techniques to get a good translation result (Thesis). Egypt: ResearchGate. ISSN 2768-0193. Retrieved 18 July 2025.
+^ Hofstadter, Douglas (30 January 2018). "The Shallowness of Google Translate". The Atlantic. Archived from the original on 22 March 2020. Retrieved 16 February 2022.
+Further reading
+Olive Classe, Encyclopedia of literary translation into English, vol. 1, Taylor & Francis, 2000, ISBN 1-884964-36-2, p. viii.

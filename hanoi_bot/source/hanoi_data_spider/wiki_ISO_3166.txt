@@ -1,0 +1,842 @@
+Standard codes for geographical names
+"Geographic code" redirects here; not to be confused with Geographic coding.This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages)
+This article may rely excessively on sources too closely associated with the subject, potentially preventing the article from being verifiable and neutral. Please help improve it by replacing them with more appropriate citations to reliable, independent sources. (March 2018) (Learn how and when to remove this message)
+This article relies largely or entirely on a single source. Relevant discussion may be found on the talk page. Please help improve this article by introducing  citations to additional sources.Find sources: "ISO 3166" – news · newspapers · books · scholar · JSTOR (November 2024)
+(Learn how and when to remove this message)
+ISO 3166 is a standard published by the International Organization for Standardization (ISO) that defines codes for the names of countries, dependent territories, special areas of geographical interest, and their principal subdivisions (e.g., provinces or states). The official name of the standard is Codes for the representation of names of countries and their subdivisions.
+Parts
+It consists of three parts:
+ISO 3166-1, Codes for the representation of names of countries and their subdivisions – Part 1: Country code, defines codes for the names of countries, dependent territories, and special areas of geographical interest. It defines three sets of country codes:
+ISO 3166-1 alpha-2 – two-letter country codes which are the most widely used of the three, and used most prominently for the Internet's country code top-level domains (with a few exceptions).
+ISO 3166-1 alpha-3 – three-letter country codes which allow a better visual association between the codes and the country names than the alpha-2 codes.
+ISO 3166-1 numeric – three-digit country codes which are identical to those developed and maintained by the United Nations Statistics Division, with the advantage of script (writing system) independence, and hence useful for people or systems using non-Latin scripts.
+ISO 3166-2, Codes for the representation of names of countries and their subdivisions – Part 2: Country subdivision code, defines codes for the names of the principal subdivisions (e.g., provinces, states, departments, regions) of all countries coded in ISO 3166-1.
+ISO 3166-3, Codes for the representation of names of countries and their subdivisions – Part 3: Code for formerly used names of countries, defines codes for country names which have been deleted from ISO 3166-1 since its first publication in 1974.
+Editions
+The first edition of ISO 3166, which included only alphabetic country codes, was published in 1974. The second edition, published in 1981, also included numeric country codes, with the third and fourth editions published in 1988 and 1993 respectively. The fifth edition, published between 1997 and 1999, was expanded into three parts to include codes for subdivisions and former countries.
+ISO 3166 Maintenance Agency
+The ISO 3166 standard is maintained by the ISO 3166 Maintenance Agency (ISO 3166/MA), located at the ISO central office in Geneva. Originally it was located at the Deutsches Institut für Normung (DIN) in Berlin. Its principal tasks are:
+To add and to eliminate country names and to assign code elements to them;
+To publish lists of country names and code elements;
+To maintain a reference list of all country code elements and subdivision code elements used and their period of use;
+To issue newsletters announcing changes to the code tables;
+To advise users on the application of ISO 3166.
+Members
+There are fifteen experts with voting rights on the ISO 3166/MA. Nine are representatives of national standards organizations:
+Association française de normalisation (AFNOR) – France
+American National Standards Institute (ANSI) – United States
+British Standards Institution (BSI) – United Kingdom
+Deutsches Institut für Normung (DIN) – Germany
+Japanese Industrial Standards Committee (JISC) – Japan
+Standards Australia (SA) – Australia
+Kenya Bureau of Standards (KEBS) – Kenya
+Standardization Administration of China (SAC) – China
+Swedish Standards Institute (SIS) – Sweden
+The other six are representatives of major United Nations agencies or other international organizations who are all users of ISO 3166-1:
+International Atomic Energy Agency (IAEA)
+International Civil Aviation Organization (ICAO)
+International Telecommunication Union (ITU)
+Internet Corporation for Assigned Names and Numbers (ICANN)
+Universal Postal Union (UPU)
+United Nations Economic Commission for Europe (UNECE)
+The ISO 3166/MA has further associated members who do not participate in the votes but who, through their expertise, have significant influence on the decision-taking procedure in the maintenance agency.
+Codes beginning with "X"
+Country codes beginning with "X" are used for private custom use (reserved), never for official codes. Despite the words "private custom", the use may include other public standards. ISO affirms that no country code beginning with X will ever be standardised.[a] Examples of X codes include:
+The ISO 3166-based NATO country codes (STANAG 1059, 9th edition) use "X" codes for imaginary exercise countries ranging from XXB for "Brownland" to XXY for "Yellowland", as well as for major commands such as XXE for SHAPE or XXS for SACLANT.
+X currencies defined in ISO 4217.
+Current country codes
+Main article: List of ISO 3166 country codes
+See also
+Geography portal
+International Organization for Standardization – International standards development organization
+ISO standards
+ISO 3166
+ISO 3166-1 – ISO standard for country codes
+ISO 3166-1 alpha-2 – Two-letter country codes defined in ISO 3166-1
+ISO 3166-1 alpha-3 – Three-letter country codes defined in ISO 3166-1
+ISO 3166-1 numeric – Three-digit numeric code to identify countries
+ISO 3166-2 – ISO standard country subdivision codes
+ISO 3166-3 – Code for formerly used names of countries
+List of ISO 3166 country codes
+Country code – Identification code for countries
+International vehicle registration code – Codes used to identify where a vehicle is registered
+Lists of sovereign states and dependent territories
+Sovereign state – State having the highest authority over a territory
+List of sovereign states
+List of associated states – Minor partner in a formal, free relationship with a typically larger state
+List of de facto states
+Dependent territory – Territory that does not possess full political independence as a sovereign state
+United Nations – Intergovernmental organization
+Member states of the United Nations
+United Nations list of non-self-governing territories – Type of territory defined by the United Nations Charter
+Explanatory notes
+^ XK for Kosovo is a unilateral "user assigned code" and not an ISO 3166 standard country code.
+References
+^ a b c d "Country Codes - ISO 3166". International Organization for Standardization (ISO).
+External links
+ISO 3166 Maintenance Agency, International Organization for Standardization (ISO)
+vteISO 3166 – codes for the representation of names of countries and their subdivisionsList of ISO 3166 country codesISO 3166-1 – country codes
+alpha-2
+alpha-3
+numeric
+ISO 3166-2 – countrysubdivision codes
+AD
+AE
+AF
+AG
+AI
+AL
+AM
+AO
+AQ
+AR
+AS
+AT
+AU
+AW
+AX
+AZ
+BA
+BB
+BD
+BE
+BF
+BG
+BH
+BI
+BJ
+BL
+BM
+BN
+BO
+BQ
+BR
+BS
+BT
+BV
+BW
+BY
+BZ
+CA
+CC
+CD
+CF
+CG
+CH
+CI
+CK
+CL
+CM
+CN
+CO
+CR
+CU
+CV
+CW
+CX
+CY
+CZ
+DE
+DJ
+DK
+DM
+DO
+DZ
+EC
+EE
+EG
+EH
+ER
+ES
+ET
+FI
+FJ
+FK
+FM
+FO
+FR
+GA
+GB
+GD
+GE
+GF
+GG
+GH
+GI
+GL
+GM
+GN
+GP
+GQ
+GR
+GS
+GT
+GU
+GW
+GY
+HK
+HM
+HN
+HR
+HT
+HU
+ID
+IE
+IL
+IM
+IN
+IO
+IQ
+IR
+IS
+IT
+JE
+JM
+JO
+JP
+KE
+KG
+KH
+KI
+KM
+KN
+KP
+KR
+KW
+KY
+KZ
+LA
+LB
+LC
+LI
+LK
+LR
+LS
+LT
+LU
+LV
+LY
+MA
+MC
+MD
+ME
+MF
+MG
+MH
+MK
+ML
+MM
+MN
+MO
+MP
+MQ
+MR
+MS
+MT
+MU
+MV
+MW
+MX
+MY
+MZ
+NA
+NC
+NE
+NF
+NG
+NI
+NL
+NO
+NP
+NR
+NU
+NZ
+OM
+PA
+PE
+PF
+PG
+PH
+PK
+PL
+PM
+PN
+PR
+PS
+PT
+PW
+PY
+QA
+RE
+RO
+RS
+RU
+RW
+SA
+SB
+SC
+SD
+SE
+SG
+SH
+SI
+SJ
+SK
+SL
+SM
+SN
+SO
+SR
+SS
+ST
+SV
+SX
+SY
+SZ
+TC
+TD
+TF
+TG
+TH
+TJ
+TK
+TLa
+TM
+TN
+TO
+TR
+TT
+TV
+TW
+TZ
+UA
+UG
+UM
+US
+UY
+UZ
+VA
+VC
+VE
+VG
+VI
+VN
+VU
+WF
+WS
+YE
+YT
+ZA
+ZM
+ZW
+deleted
+AN
+CSb
+ISO 3166-3 – codes forformer names of countries
+List
+a changed from TP
+b changed from YU
+vteGeocode systemsCountry codes
+IANA country code
+ISO 3166-1
+alpha-2
+alpha-3
+numeric
+Aircraft prefixes
+IOC country code
+FIFA country code
+Vehicle country codes
+FIPS country code (FIPS 10-4)
+FIPS 6-4
+Administrative codes and country subdivisions
+ISO 3166-2
+FIPS place code (FIPS 55)
+FIPS state code (FIPS 5-2)
+NUTS (EU)
+GSS codes (United Kingdom)
+SGC codes (Canada)
+UN M.49 (UN)
+Airport codes
+IATA airport code
+ICAO airport code
+Geodesicplace codesGlobal
+C-squares
+Geohash
+Geohash-36
+GEOREF
+International Map of the World indexing system
+Mapcode
+Marsden square
+Military Grid Reference System
+Natural Area Code
+Open Location Code
+QDGC
+UN/LOCODE
+UTM
+WMO squares
+Regional
+ICES Statistical Rectangles (north-east Atlantic region)
+Irish grid reference system
+National Topographic System (Canada)
+Ordnance Survey National Grid (UK)
+National Level Addressing Grid (India)
+Postal codes
+Australian post codes
+CEP (Brazil)
+Eircodes (Republic of Ireland)
+New Zealand post codes
+Postal Index Number (India)
+United Kingdom post codes
+ZIP Code (United States)
+Telephony
+ITU-R country codes
+ITU-T country calling codes
+ITU-T mobile calling codes
+Amateur radio
+Maidenhead Locator System
+Historical : QRA locator
+vteInternational Organization for Standardization (ISO) standardsList of ISO standards – ISO romanizations – IEC standards1–9999
+1
+2
+3
+4
+6
+7
+9
+16
+17
+31
+-0
+-1
+-3
+-4
+-5
+-6
+-7
+-8
+-9
+-10
+-11
+-12
+-13
+68-1
+128
+216
+217
+226
+228
+233
+259
+261
+262
+302
+306
+361
+500
+518
+519
+639
+-1
+-2
+-3
+-5
+-6
+646
+657
+668
+690
+704
+732
+764
+838
+843
+860
+898
+965
+999
+1000
+1004
+1007
+1073-1
+1073-2
+1155
+1413
+1538
+1629
+1745
+1989
+2014
+2015
+2022
+2033
+2047
+2108
+2145
+2146
+2240
+2281
+2533
+2709
+2711
+2720
+2788
+2848
+2852
+2921
+3029
+3103
+3166
+-1
+-2
+-3
+3297
+3307
+3601
+3602
+3864
+3901
+3950
+3977
+4031
+4157
+4165
+4217
+4909
+5218
+5426
+5427
+5428
+5725
+5775
+5776
+5800
+5807
+5964
+6166
+6344
+6346
+6373
+6385
+6425
+6429
+6438
+6523
+6709
+6943
+7001
+7002
+7010
+7027
+7064
+7098
+7185
+7200
+7498
+-1
+7637
+7736
+7810
+7811
+7812
+7813
+7816
+7942
+8000
+8093
+8178
+8217
+8373
+8501-1
+8571
+8583
+8601
+8613
+8632
+8651
+8652
+8691
+8805/8806
+8807
+8820-5
+8859
+-1
+-2
+-3
+-4
+-5
+-6
+-7
+-8
+-8-I
+-9
+-10
+-11
+-12
+-13
+-14
+-15
+-16
+8879
+9000/9001
+9036
+9075
+9126
+9141
+9227
+9241
+9293
+9314
+9362
+9407
+9496
+9506
+9529
+9564
+9592/9593
+9594
+9660
+9797-1
+9897
+9899
+9945
+9984
+9985
+9995
+10000–19999
+10006
+10007
+10116
+10118-3
+10160
+10161
+10165
+10179
+10206
+10218
+10279
+10303
+-11
+-21
+-22
+-28
+-238
+10383
+10585
+10589
+10628
+10646
+10664
+10746
+10861
+10957
+10962
+10967
+11073
+11170
+11172
+11179
+11404
+11544
+11783
+11784
+11785
+11801
+11889
+11898
+11940 (-2)
+11941
+11941 (TR)
+11992
+12006
+12052
+12182
+12207
+12234-2
+12620
+13211
+-1
+-2
+13216
+13250
+13399
+13406-2
+13450
+13485
+13490
+13567
+13568
+13584
+13616
+13816
+13818
+14000
+14031
+14224
+14289
+14396
+14443
+14496
+-2
+-3
+-6
+-10
+-11
+-12
+-14
+-17
+-20
+14617
+14644
+14649
+14651
+14698
+14764
+14882
+14971
+15022
+15189
+15288
+15291
+15398
+15408
+15444
+-3
+-9
+15445
+15438
+15504
+15511
+15686
+15693
+15706
+-2
+15707
+15897
+15919
+15924
+15926
+15926 WIP
+15930
+15938
+16023
+16262
+16355-1
+16485
+16612-2
+16750
+16949 (TS)
+17024
+17025
+17100
+17203
+17369
+17442
+17506
+17799
+18004
+18014
+18181
+18245
+18629
+18760
+18916
+19005
+19011
+19092
+-1
+-2
+19114
+19115
+19125
+19136
+19407
+19439
+19500
+19501
+19502
+19503
+19505
+19506
+19507
+19508
+19509
+19510
+19600
+19752
+19757
+19770
+19775-1
+19794-5
+19831
+20000–29999
+20000
+20022
+20121
+20400
+20802
+20830
+21000
+21001
+21047
+21122
+21500
+21778
+21827
+22000
+22275
+22300
+22301
+22395
+22537
+23000
+23003
+23008
+23009
+23090-3
+23092
+23094-1
+23094-2
+23270
+23271
+23360
+23941
+24517
+24613
+24617
+24707
+24728
+25178
+25964
+26000
+26262
+26300
+26324
+27000 series
+27000
+27001
+27002
+27005
+27006
+27729
+28000
+29110
+29148
+29199-2
+29500
+30000+
+30170
+31000
+32000
+37001
+38500
+39075
+40314
+40500
+42010
+45001
+50001
+55000
+56000
+80000
+Category
+Authority control databases InternationalFASTNationalUnited StatesIsrael

@@ -1,0 +1,74 @@
+Asteroid
+7816 Hanoi, provisional designation 1987 YA, is an eccentric stony asteroid and Mars-crosser from the inner regions of the asteroid belt, approximately 3 kilometers in diameter. It was discovered on 18 December 1987, by Japanese astronomer Masahiro Koishikawa at the Ayashi Station (391) of the Sendai Astronomical Observatory, Japan, and later named after the Vietnamese capital of Hanoi.
+Orbit and classification
+Hanoi orbits the Sun in the inner main-belt at a distance of 1.6–3.0 AU once every 3 years and 6 months (1,287 days). Its orbit has an eccentricity of 0.29 and an inclination of 2° with respect to the ecliptic. No precoveries were taken. The asteroid's observation arc begins with its official discovery observation.
+Physical characteristics
+Lightcurves
+In November 2011, a rotational lightcurve of Hanoi was obtained from photometric observations made American astronomer by Brian Warner at his Palmer Divide Observatory in Colorado. The lightcurve gave a rotation period of 5.18±0.02 hours with a brightness variation of 0.72 magnitude (U=2+). Ten years later, remeasurements of the original images rendered a slightly refined period of 5.17±0.01 and an amplitude of 0.77 (U=3-).
+Diameter and albedo
+The Collaborative Asteroid Lightcurve Link assumes a standard albedo for stony asteroids of 0.20, and calculates a diameter of 3.0 kilometers with an absolute magnitude of 15.0.
+Naming
+This minor planet was named after the city of Hanoi, capital of Vietnam, which the discoverer visited in 1997. Together with astronomer Yoshihide Kozai, after whom the minor planet 3040 Kozai is named, he assisted local astronomers install a Schmidt-Cassegrain and a refracting telescope at HNUE. The installed instrumentation was funded by the Japanese Sumitomo Foundation, with the intention to foster Vietnamese astronomical research. The official naming citation was published by the Minor Planet Center on 2 February 1999 (M.P.C. 33790).
+See also
+List of astronomical objects discovered by Masahiro Koishikawa
+References
+^ a b c d e "JPL Small-Body Database Browser: 7816 Hanoi (1987 YA)" (2017-05-02 last obs.). Jet Propulsion Laboratory. Retrieved 22 June 2017.
+^ a b c Schmadel, Lutz D. (2007). "(7816) Hanoi". Dictionary of Minor Planet Names – (7816) Hanoi. Springer Berlin Heidelberg. p. 617. doi:10.1007/978-3-540-29925-7_6690. ISBN 978-3-540-00238-3.
+^ a b c d e f "LCDB Data for (7816) Hanoi". Asteroid Lightcurve Database (LCDB). Retrieved 26 May 2016.
+^ a b Warner, Brian D. (January 2011). "Upon Further Review: V. An Examination of Previous Lightcurve Analysis from the Palmer Divide Observatory". The Minor Planet Bulletin. 38 (1): 63–65. Bibcode:2011MPBu...38...63W. ISSN 1052-8091. Retrieved 26 May 2016.
+^ a b Warner, B. D. (June 2002). "Asteroid Photometry at the Palmer Divide Observatory: Results for 620 Drakonia, 3447 Burkhalter, and 7816 Hanoi". The Minor Planet Bulletin. 29: 27–28. Bibcode:2002MPBu...29...27W. Retrieved 26 May 2016.
+^ Veres, Peter; Jedicke, Robert; Fitzsimmons, Alan; Denneau, Larry; Granvik, Mikael; Bolin, Bryce; et al. (November 2015). "Absolute magnitudes and slope parameters for 250,000 asteroids observed by Pan-STARRS PS1 - Preliminary results". Icarus. 261: 34–47. arXiv:1506.00762. Bibcode:2015Icar..261...34V. doi:10.1016/j.icarus.2015.08.007. Retrieved 26 May 2016.
+^ a b "7816 Hanoi (1987 YA)". Minor Planet Center. Retrieved 26 May 2016.
+^ "MPC/MPO/MPS Archive". Minor Planet Center. Retrieved 26 May 2016.
+External links
+The Palmer Divide Observatory: Tour given by Brian Warner on YouTube (time 4:03 min.)
+Lightcurve plot of 7816 Hanoi, Palmer Divide Observatory, B. D. Warner (2001)
+Asteroid Lightcurve Database (LCDB), query form (info Archived 16 December 2017 at the Wayback Machine)
+Dictionary of Minor Planet Names, Google books
+Asteroids and comets rotation curves, CdR – Observatoire de Genève, Raoul Behrend
+Discovery Circumstances: Numbered Minor Planets (5001)-(10000) – Minor Planet Center
+7816 Hanoi at AstDyS-2, Asteroids—Dynamic Site
+Ephemeris · Observation prediction · Orbital info · Proper elements · Observational info
+7816 Hanoi at the JPL Small-Body Database Close approach · Discovery · Ephemeris · Orbit viewer · Orbit parameters · Physical parameters
+vteMinor planets navigator
+7815 Dolon
+7816 Hanoi
+7817 Zibiturtle
+vteSmall Solar System bodiesMinor planets
+Designation
+Groups
+List
+Moon
+Meanings of names
+Asteroid
+Active
+Aten asteroid
+Asteroid belt
+Family
+Jupiter trojan
+Near-Earth
+Spectral types
+Distant minor planet
+Centaur
+Neptune trojan
+Damocloid
+Trans-Neptunian object
+Detached
+Kuiper belt
+Oort cloud
+Scattered disc
+Comets
+Extinct
+Great
+Halley-type
+Hyperbolic
+Long-period
+Lost
+Near-parabolic
+Periodic
+Sungrazing
+Other
+Cosmic dust
+Meteoroids
+Space debris
+Authority control databases JPL SBDBMPC

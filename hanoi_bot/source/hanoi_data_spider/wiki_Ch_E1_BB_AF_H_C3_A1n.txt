@@ -1,0 +1,943 @@
+Chinese characters used in Vietnamese writing
+This article contains chữ Nôm text. Without proper rendering support, you may see question marks, boxes, or other symbols instead of chữ Nôm.
+Chinese characters
+Chinese family of scripts
+Written Chinese
+Kanji
+Hanja
+Chữ Hán
+Evolution of script styles
+Neolithic symbols in China
+Oracle bone
+Bronze
+Seal
+Large
+Small
+Bird-worm
+Clerical
+Cursive
+Semi-cursive
+Regular
+Flat brush
+Modern typefaces
+Fangsong
+Ming
+Hei
+Properties and classification
+Components
+Strokes
+order
+Radicals
+Orthography
+jiu zixing
+xin zixing
+Digital encoding
+Collation and standards
+Kangxi Dictionary forms (1716)
+Commonly Used Characters (PRC, 2013)
+Commonly-Used Characters (Hong Kong, 2007)
+Nan Min Recommended Characters (Taiwan, 2009)
+Standard Form of National Characters (Taiwan, 1982)
+Jōyō kanji (Japan, 2010)
+Reforms
+Simplified characters
+second round
+Traditional characters
+debate
+Japanese script reform
+kyūjitai
+Homographs and readings
+Literary and colloquial readings
+Kanbun
+Idu
+Variants
+Zetian characters
+Derived systems
+Kana
+man'yōgana
+hiragana
+katakana
+Jurchen script
+Khitan
+large
+small
+Nüshu
+Bopomofo
+Slavonic transcription
+Transliteration of Chinesevte
+Chữ Hán (Vietnamese: 𡨸漢 [t͡ɕɯ˦ˀ˥ haːn˧˦] ⓘ, lit. 'Han characters') are the Chinese characters that were used to write Literary Chinese (Hán văn; 漢文) and Sino-Vietnamese vocabulary in Vietnamese. They were officially used in Vietnam after the Red River Delta region was incorporated into the Han dynasty and continued to be used until the early 20th century.
+Terminology
+The main Vietnamese term used for Chinese characters is chữ Hán (𡨸漢). It is made of chữ meaning 'character' and Hán 'Han (referring to the Han dynasty)'. Other synonyms of chữ Hán includes chữ Nho (𡨸儒 [t͡ɕɯ˦ˀ˥ ɲɔ˧˧], literally 'Confucian characters') and Hán tự[a] (漢字 [haːn˧˦ tɯ˧˨ʔ] ⓘ) which was borrowed directly from Chinese.
+Chữ Nho was first mentioned in Phạm Đình Hổ's essay Vũ trung tùy bút (雨中隨筆 lit. 'Essays in the Rain'), where it initially described a calligraphic style of writing Chinese characters. Over time, however, the term evolved and broadened in scope, eventually coming to refer to the Chinese script in general. This meaning came from the viewpoint that the script belonged to followers of Confucianism. This is further shown with Neo-Confucianism becoming the state ideology of the Lê dynasty.
+Classical Chinese is referred to as Hán văn (漢文 [haːn˧˦ van˧˧]) and văn ngôn (文言 [văn˧˧ ŋon˧˧]).
+History
+Lĩnh Nam chích quái (嶺南摭怪) is a 14th-century Vietnamese semi-fictional work written in chữ Hán by Trần Thế Pháp.
+History of the Loss of Vietnam (越南亡國史), is a Vietnamese book written in chữ Hán, written by Phan Bội Châu while he was in Japan. It was published by Liang Qichao, a leading Chinese nationalist revolutionary scholar then in Japan
+After the conquest of Nanyue (Vietnamese: Nam Việt; chữ Hán: 南越), parts of modern-day Northern Vietnam were incorporated into the Jiāozhǐ province (Vietnamese: Giao Chỉ; chữ Hán: 交趾) of the Han dynasty. It was during this era, that the Red River Delta was under direct Chinese rule for about a millennium. Around this time, Chinese characters became widespread in northern Vietnam. Government documents, literature, and religious texts such as Buddhist sutras were all written in Literary Chinese (Vietnamese: Hán văn; chữ Hán: 漢文). From independence from China and onward, Literary Chinese still remained as the official language for writing whether if it was government documents or literature. Every succeeding dynasty modeled their imperial exams after China's model. Scholars drew lessons from Neo-Confucianism and used its teachings to implement laws in the country. The spread of Confucianism meant the spread of Chinese characters, thus the name for Chinese characters in Vietnamese is called chữ Nho (literally: 'Confucian characters'; 𡨸儒). Scholars were focused on reading Chinese classics such as the Four Books and Five Classics. While literature in Vietnamese (written with chữ Nôm) was the minority. Literature such as Nam quốc sơn hà (chữ Hán: 南國山河) and Truyền kỳ mạn lục (chữ Hán: 傳奇漫錄) being written with Chinese characters. With every new dynasty with the exception of two dynasties,[b] Literary Chinese and thus Chinese characters remained in common usage.[citation needed]
+It was not until in the 20th century that Chinese characters alongside chữ Nôm began to fall into disuse. The French Indo-Chinese administration sought to westernise and modernise Vietnam by abolishing the Confucian court examinations. During this time, the French language was used for the administration. The French officials favoured Vietnamese being written in the Vietnamese alphabet. Chinese characters were still being taught in classes (in South Vietnam) up to 1975, but failed to be a part of the new elementary curriculum complied by Ministry of Education and Training after the Vietnam War.A Vietnamese edict (1765) written in chữ Hán. It uses the Lệnh thư script.
+Today, Chinese characters can still be seen adorning temples and old buildings. Chữ Hán is now relegated to obscurity and cultural aspects of Vietnam. During Vietnamese festivals, calligraphists will write some couplets written in Chinese characters wishing prosperity and longevity. Calligraphists that are skilled in calligraphy are called ông đồ. This is especially reflected in the poem "Ông đồ", by Vũ Đình Liên. The poem talks about the ông đồ during Tết and how the art of Vietnamese calligraphy is no longer appreciated.
+A Vietnamese calligraphist practicing calligraphy written in chữ Hán during Tết.
+Education
+The preface of Khải đồng thuyết ước (啟童說約; 1853) written by Phạm Phục Trai (范复齋), contains the following passage:余童年，先君子從俗命之，先讀《三字經》及三皇諸史，次則讀經傳，習時舉業文字，求合場規，取青紫而已。Dư đồng niên, tiên quân tử tùng tục mệnh chi, tiên độc “Tam tự kinh” cập Tam Hoàng chư sử, thứ tắc độc kinh truyện, tập thì cử nghiệp văn tự, cầu hợp trường quy, thủ thanh tử nhi dĩ.Tôi hồi tuổi nhỏ nghe các bậc quân tử đời trước theo lệ thường dạy mà dạy bảo, trước hết đọc Tam tự kinh và các sử đời Tam Hoàng, tiếp theo thì đọc kinh truyện, tập lối chữ nghĩa cử nghiệp thời thượng, sao cho hợp trường quy để được làm quan mà thôi.In my childhood, under the guidance of my elders and conforming to the customs, I first studied the "Three Character Classic" and various histories of the Three Emperors. Afterward, I delved into the classics and their commentaries, honing my skills in calligraphy and writing, aiming to conform to the rules of society and attain a respectable status.Children around the age of 6–8 begin learning chữ Hán at schools. Students began by learning characters from books such as Nhất thiên tự (一千字; 'one thousand characters'), Tam thiên tự (三千字; 'three thousand characters'), Ngũ thiên tự (五千字; 'five thousand characters'), and the Three Character Classic (三字經). The primers were often glossed with chữ Nôm. As such with Nhất thiên tự (一千字), it was designed to allow students to make the transition from Vietnamese grammar to Classical Chinese grammar. If students read the Chinese characters only, the words will be in an alternating rhyme of three and four, but if it was read with the chữ Nôm glosses, it would be in the Vietnamese lục bát rhyme. These books gave students a foundation to start learning more difficult texts that involved longer sentences and more difficult grammatical structures in Literary Chinese. Students would study texts such as Sơ học vấn tân (𥘉學問津; 'inquiring in elementary studies'), Ấu học ngũ ngôn thi (幼學五言詩; 'elementary learning of the five-character verses'), Minh tâm bảo giám (明心寶鑑; 'precious lessons of enlightenment'), and Minh Đạo gia huấn (明道家訓; 'precepts of Minh Đạo'). These books taught the basic sentences necessary to read Literary Chinese and taught core Confucian values and concepts such as filial piety. In Sơ học vấn tân (𥘉學問津), it has four character phrases that were divided into three sections, one on Chinese history, then Vietnamese history, and lastly on words of advice on education.
+During the period of reformed imperial examinations (khoa cử cải lương; 科舉改良) that took place from 1906 to 1919, there were three grades of education. Students would start learning Chinese characters beginning from the age of 6. The first grade level was called ấu học (幼學) (ages 6–12), next was tiểu học (小學) (ages under 27), and then finally, trung học (中學) (ages under 30). Đại học (大學) at this time referred to students studying in the national academies.
+The cover page of Hán-văn Giáo-khoa thư, the textbook used in South Vietnam to teach Literary Chinese and chữ Hán.
+The education reform by North Vietnam in 1950 eliminated the use of chữ Hán and chữ Nôm. Chinese characters were still taught in schools in South Vietnam until 1975. During those times, the textbooks that were used were mainly derived from colonial textbooks. There were two main textbooks, Hán-văn tân khóa bản (漢文新課本; 1973) and Hán-văn giáo-khoa thư (漢文敎科書; 1965).[c] Students could begin learning Chinese characters in secondary school. The department dealing with Literary Chinese and Chinese characters was called Ban Hán-tự D. Students could either chose to learn a second language such as English and French or choose to learn Literary Chinese. Exams for Literary Chinese mainly tested students on their ability to translate Literary Chinese to Vietnamese. These exams typically took around 2 hours.
+Uses
+Names
+See also: Địa danh
+In Vietnam, many provinces and cities have names that come from Sino-Vietnamese words and were written using Chinese characters. This was done because historically the government administration needed to have a way to write down these names, as some native names did not have characters. Even well-known places like Hanoi (河內) and Huế (化) were written in Chinese characters. Often, villages only had one-word names in Vietnamese.[citation needed]
+Some Sino-Vietnamese names were translated from their original names, like Tam Điệp Quan (三疊關) being the Sino-Vietnamese name for Đèo Ba Dội.[citation needed]
+Place names
+Chinese characters
+Sino-Vietnamese name (tên Chữ)
+Chữ Nôm
+Vietnamese name (tên Nôm)
+河內
+Hà Nội
+仉𢄂
+Kẻ Chợ
+紅河
+Hồng Hà
+滝𫡔
+Sông Cái
+嘉定
+Gia Định
+柴棍
+Sài Gòn
+傘園山
+Tản Viên Sơn
+𡶀𠀧位
+Núi Ba Vì
+Practically all surnames in Vietnamese are Sino-Vietnamese words; they were once written in Chinese characters. Such as common surnames include Nguyễn (阮), Trần (陳), Lê (黎), Lý (李), etc.[d]
+The village gate of Ước Lễ, can still be seen adorned with Chinese characters. The characters read 約禮門 (Vietnamese: Ước Lễ Môn)
+Readings for characters
+A comparison between Sino-Vietnamese (left) vocabulary with Mandarin and Cantonese pronunciations below and native Vietnamese vocabulary (right).
+Owing to historical contact with Chinese characters before the adoption of Chinese characters and how they were adapted into Vietnamese, multiple readings can exist for a single character. While most characters usually have one or two pronunciations, some characters can have up to as many as four pronunciations and more. An example of this would be the character 行 hàng – which could have the readings hàng, hành, hãng, hạng, and hạnh.[e] The readings typically depend on the context and definition of the word. If talking about a store or goods, the reading hàng would be used, but if talking about virtue, the reading hạnh would be used. But typically, knowing what readings was not a large problem due to context and compound words. Most Sino-Vietnamese words are restricted to being in compound words. Readings for chữ Hán, often classified into Sino-Vietnamese readings and Non-Sino-Vietnamese readings. Non-Sino-Vietnamese readings are derived from Old Chinese and recent Chinese borrowings during the 17th–20th centuries when Chinese people migrated to Vietnam. Most of these readings were food related as Cantonese Chinese had introduced their food into Vietnam. Borrowings from Old Chinese are also referred to as Early Sino-Vietnamese pronunciations according to Mark Alves.
+Sino-Vietnamese readings
+See also: Sino-Xenic pronunciations
+Sino-Vietnamese readings are usually referred to as âm Hán Việt (音漢越; literally "sound Sino-Vietnamese"), which are Vietnamese systematic pronunciations of Middle Chinese characters. These readings were largely borrowed into Vietnamese during the late Tang dynasty (618–907). Vietnamese scholars used Chinese rime dictionaries to derive consistent pronunciations for Chinese characters. After Vietnam had regained independence, its rulers sought to build the country on the Chinese model, during this time, Literary Chinese was used for formal government documents. Around this, the Japanese and Koreans also borrowed large amount of characters into their languages and derived consistent pronunciations, these pronunciations are collectively known as the Sino-Xenic pronunciations.
+Examples of Sino-Vietnamese readings
+Chinese characters
+Sino-Vietnamese
+Standard Chinese
+Cantonese
+Sino-Japanese
+Sino-Korean
+準備 'to prepare'
+chuẩn bị
+zhǔnbèi
+zeon2bei6
+junbi
+junbi
+電話 'telephone'
+điện thoại
+diànhuà
+din6waa6-2
+denwa
+jeonhwa
+四 'four'
+tứ, tư
+sì
+sei3, si3
+shi
+sa
+人民 ' people'
+nhân dân
+rénmín
+jan4man4
+jinmin
+inmin
+地名 'place name'
+địa danh
+dìmíng
+dei6meng4-2
+chimei
+jimyeong
+言語 'language'
+ngôn ngữ
+yányǔ
+jin4jyu5
+gengo
+eoneo
+中國 'China'
+Trung Quốc
+Zhōngguó
+Zung1gwok3
+Chūgoku
+Jungguk
+日本 'Japan'
+Nhật Bản
+Rìběn
+Jat6bun2
+Nihon
+Ilbon
+Non-Sino-Vietnamese readings
+See also: Non-Sinoxenic pronunciations § Vietnamese
+Non-Sino-Vietnamese readings (âm phi Hán Việt; 音非漢越) are pronunciations that were not consistently derived from Middle Chinese. Typically these readings came from Old Chinese, Cantonese, and other Chinese dialects.
+Examples of multiple-borrowed Chinese words
+Chinese
+(Old > Middle)
+Early Sino-Vietnamese
+Sino-Vietnamese
+味 *mjəts > mjɨjH
+mùi 'smell, odor'
+vị 'flavor, taste'
+婦 *bjəʔ > bjuwX
+vợ 'wife'
+phụ 'woman'
+法 *pjap > pjop
+phép 'rule, law'
+pháp 'rule, law'
+劍 *kams > kɨɐmH
+gươm 'sword'
+kiếm 'sword'
+鏡 *kraŋs > kˠiæŋH
+gương 'mirror'
+kính 'glass for windows, etc.; eyeglasses'
+茶 *rlaː > ɖˠa
+chè 'tea or a dessert soup'
+trà 'tea'
+車 *kʰlja > t͡ɕʰia
+xe 'wheeled vehicle'
+xa 'rare form of xe'
+夏 *ɡraːʔ > ɦˠaX
+hè 'summer'
+hạ '(literary) summer'
+Nôm readings
+Nôm readings (âm Nôm; 音喃) were used when there were characters that were phonetically close to a native Vietnamese word's pronunciation would be used as a chữ Nôm character. Most chữ Hán characters that were used for Vietnamese words were often used for their Sino-Vietnamese pronunciations rather than their meaning which could be completely different from the actual word being used. These characters were called chữ giả tá (phonetic loan characters), due to them being borrowed phonetically. This was one reason why it was preferred to create a chữ Nôm character rather than using a chữ Hán character causing confusion between pronunciations.
+Chinese character and Standard Chinese pronunciations
+Sino-Vietnamese pronunciations
+Sino-Vietnamese meaning
+Nôm pronunciations
+Nôm meaning
+些 'xiē'
+ta, tá
+some; a few; a little; a bit
+ta
+I, me, we
+朱 'zhū'
+chu, châu
+cinnabar; vermilion
+cho
+to give, to let, to put; for
+別 'bié'
+biệt
+to divide; to separate
+biết
+to know
+碎 'suì'
+toái
+shattered; fragmented; shredded
+tôi
+I, me
+羅 'luó'
+la
+net for catching birds
+là
+to be, is
+嘲 'cháo'
+trào
+to ridicule; to deride; to scorn; to jeer at
+chào
+hello, bye
+Types of characters
+Chữ Hán can be classified into the traditional classification for Chinese characters, this is called lục thư (六書, Chinese: liùshū), meaning six types of Chinese characters. The characters are largely based on 214 radicals set by the Kangxi Dictionary.
+Chữ chỉ sự (𡨸指事) – Ideogram; an example would be 上 (thượng, 'above') and 下 (hạ, 'below').
+Chữ tượng hình (𡨸象形) – Pictogram; an example would be 日 (nhật, 'sun') and 木 (mộc, 'tree').
+Chữ hình thanh (𡨸形聲) – Phono-semantic compound; an example would be 銅 (đồng, 'copper, currency') which is made up of semantic 金 [釒] (kim, 'metal') and phonetic 同 (đồng).[f]
+Chữ hội ý (𡨸會意) – Compound ideographs; an example would be 武 (vũ [võ], 'military, martial') which is made up of 戈 (qua, 'dagger-axe') and 止 (chỉ, 'foot, to walk').
+Chữ chuyển chú (𡨸轉注) – Derivative cognates, characters that were derived from other characters with similar meaning; an example would be 老 (lão, 'old'), which is a cognate of 考 (khảo, 'elderly').
+Chữ giả tá (𡨸假借) – Phonetic loan; an example would be 法 (Pháp, 'France') is used for the name of France. Other European countries are also referred by a chữ giả tá like 德 (Đức, 'Germany') and 意 (Ý, 'Italy').
+Variants
+This flag used by the Indochinese Communist Party, uses the simplified character, 党 (top right), instead of the traditional character đảng (黨). The photo says Đảng Cộng sản Đông Dương (党共産東洋; Indochinese Communist Party).
+Some chữ Hán characters were simplified into variants of characters that were easier to write, but they are not the same simplified characters used by current-day Chinese. According to Trịnh Khắc Mạnh, when he analysed the early 13th-century book, 釋氏寶鼎行持秘旨全章 (Thích thị Bảo đỉnh hành trì bí chỉ toàn chương), he found that the number of character variants is double the number of variants borrowed from China. This means that Vietnamese variant characters may differ from Chinese variants and simplified characters, for example:
+The word 羅 la[g] is simplified into 罗 in Chinese, but it is different in Vietnamese, 𱺵 (⿱罒𪜀). Other variants include 𦉼 (⿱罒大) and 𪜀 (⿻十ㄣ).
+Another example would be the character 沒 một which is simplified into 没 in Chinese and was simplified from 沒 to 𱥺 (⿰氵𠬠), then finally, 𠬠 (⿱丷又).
+The word 濫 lạm was simplified into 滥 in Chinese, but was simplified from 濫 to 滥 to 𪵯 (⿰氵𫜵) to 𫜵 (⿴𰀪⺀) in Vietnamese.
+Some characters matching Simplified Chinese do exist, but these characters are rare in Vietnamese literature.
+There are other variants such as 𭓇 học (variant of 學; ⿳⿰〢⿻丨𰀪冖子) and 𱻊 nghĩa (variant of 義; ⿱𦍌又).
+Another prominent example is the character, 𫢋 phật (⿰亻天) which is a common variant of the character 佛 meaning 'Buddha'. It is composed of the radicals 人 nhân [亻] and 天 thiên, all together meaning 'heavenly person'.
+Symbols
+The character 匕 (chuỷ) or 〻 is often used as an iteration mark to indicate that the current chữ Hán character is to be repeated. This is used in words that use reduplication. For example, in the poem Chinh phụ ngâm khúc (征婦吟曲), the character 悠 (du) is repeated twice in the third line of the poem. It is written as 悠〻 to represent 悠悠 (du du).
+A stele dated from 1660, on it is a poem, Miễn tử tôn hành thiện thi (勉子孫行善詩). It uses 〻 as an iteration mark.
+Vietnamese alphabet"Endlessly distant is that azure sky; who created its cause"
+du
+du
+bỉ
+thương
+hề
+thuỳ
+tạo
+nhân
+悠
+〻
+彼
+蒼
+兮
+誰
+造
+因
+The way the marker is used is very similar to how Chinese and Japanese use their iteration marker 々. Japanese uses 々 as an iteration marker, so, for example, 人人 (hitobito) would be written as 人々 (hitobito).
+See also
+Chữ Nôm
+Literary Chinese in Vietnam
+History of writing in Vietnam
+Chinese characters
+East Asian cultural sphere
+Kanji – Japanese equivalent of Chinese characters
+Hanja – Korean equivalent of Chinese characters
+Sino-Vietnamese vocabulary
+Tự Đức thánh chế tự học giải nghĩa ca - Literary Chinese - Vietnamese dictionary
+Notes
+^ Hán tự is an uncommon term for Chinese characters. In late 19th-early 20th century and modern-day Vietnamese, chữ Hán, along with chữ Nho and chữ Tàu, have been the dominant terms for "Chinese characters". Hán tự started being used due to its perceived archaism and its formality.
+^ The Hồ dynasty (茹胡) and the Tây Sơn dynasty (茹西山) are the only two dynasties that used chữ Nôm officially unlike other dynasties that used Literary Chinese instead.
+^ Based on the book, Hán-văn tân giáo-khoa thư (1929).
+^ Native names do exist, but are rare. Some examples include Giỏi, Sen, Gái, Nễ, etc.
+^ This is not including Nôm readings such as hàng, hành, hăng, and ngành.
+^ Also known as chữ hài thanh (𡨸諧聲); tượng thanh (象聲).
+^ The Nôm reading of the character is là 'to be'. 羅 is a very common character in Nôm texts.
+References
+^ Evans, Jonathan; Fernandez, Fruela, eds. (April 26, 2018). The Routledge Handbook of Translation and Politics. Routledge. p. 511. ISBN 978-1-138-65756-4. Discussing the history of translation in Vietnam without mentioning the history of the Vietnamese written languages would be a mistake because the systems of written language in Vietnam passed through three stages: Chữ Hán (Chinese characters), Nôm (ideograms specific to Vietnam) and Chữ quốc ngữ (modern Vietnamese, written using adapted Latinate script.
+^ Nguyễn, Tuấn Cường; Bùi, Anh Chưởng (October 11, 2020). "The Chinese script, Confucian script, and Nôm script: Some reflections on writing and politics in monarchical Vietnam". Journal of Chinese Writing Systems. 4 (3): 149. doi:10.1177/2513850220952175.
+^ Trịnh, Ngọc Linh (30 September 2023). "Confucianism in Vietnam: A Hauntology-based Analysis of Political Discourse". Journal of Daesoon Thought and the Religions of East Asia. 3 (1): 87–108. doi:10.25050/JDTREA.2023.3.1.87.
+^ Hoàng, Phê (2003). Từ điển tiếng Việt (in Vietnamese). Đà Nẵng Publishing House. p. 1101. văn ngôn d. Ngôn ngữ sách vở, dựa trên tiếng Hán cổ, thông dụng ở Trung Quốc trước cuộc vận động Ngũ Tứ (1919); đối lập với bạch thoại.
+^ Handel, Zev (2019). Sinography: The Borrowing and Adaptation of the Chinese Script. BRILL. p. 125. ISBN 9789004386327.
+^ Handel, Zev (2019). Sinography: The Borrowing and Adaptation of the Chinese Script. BRILL. p. 126. ISBN 9789004386327.
+^ Li, Hanke (2022). "The Construction of National Identity from the Perspective of the Change of Chinese Status in Vietnamese Language Policy". pp. 175–176.
+^ Nguyễn, Tuấn Cường (7 October 2019). "Research of square scripts in Vietnam: An overview and prospects". Journal of Chinese Writing Systems. 3 (3): 5. doi:10.1177/2513850219861167. S2CID 211673682.
+^ a b Nguyễn, Thị Ngà (28 January 2022). "Đến với bài thơ hay "Ông đồ" của Vũ Đình Liên". Báo Hưng Yên (in Vietnamese).
+^ Nguyễn, Tuấn Cường (2015). "Giáo dục Hán văn bậc tiểu học tại Việt Nam thời xưa qua trường hợp sách Tam tự kinh". p. 15.
+^ a b Phạm, Văn Thịnh (February 2024). "The Vietnamese education system during the Nguyen Dynasty (1802-1945) - The decline and importance of feudal education for class and national interests" (PDF). International Journal of Multidisciplinary Research and Growth Evaluation. 5 (1): 626–634.
+^ Nguyễn, Đình Hòa. "Vietnamese phonology and Graphemic Borrowings from Chinese: The book of 3,000 characters Revisited" (PDF). Mon-Khmer Studies.
+^ a b Woodside, Alexander Barton (1971). Vietnam and the Chinese Model: A Comparative Study of Vietnamese and Chinese Government in the First Half of the Nineteenth Century (1st ed.). Harvard University Asia Center. pp. 192–193.
+^ Nguyễn, Tuấn Cường (2015). "Giáo dục Hán văn bậc tiểu học tại Việt Nam thời xưa qua trường hợp sách Tam tự kinh". p. 31.
+^ Nguyễn, Tuấn Cường (2015). "Giáo dục Hán văn bậc tiểu học tại Việt Nam thời xưa qua trường hợp sách Tam tự kinh". p. 30.
+^ "Ai "bức tử" chữ Hán-Nôm?". VUSTA. 11 April 2009. Archived from the original on 14 September 2016. Đặc biệt đến năm 1950, khi có cải cách giáo dục thì chữ Hán ra rìa hoàn toàn (chúng tôi nhấn-VTK).
+^ a b c Trần, Văn Chánh (24 July 2019). "Chương trình giáo dục và sách giáo khoa thời Việt Nam Cộng Hòa". Hội Ái Hữu Petrus Trương Vĩnh Ký Úc Châu.
+^ "Tra từ: c=行 – Từ điển Hán Nôm". Từ điển Hán Nôm.
+^ Trần, Khánh (1993). The Ethnic Chinese and Economic Development in Vietnam. Institute of Southeast Asian Studies. ISBN 9789813016675.
+^ Alves, Mark (2017). "Identifying Early Sino-Vietnamese Vocabulary via Linguistic, Historical, Archaeological, and Ethnological Data". Bulletin of Chinese Linguistics.
+^ Trần, Uyên Thi (2005). "Thử tìm hiểu luật biến âm qua hai bản Nôm" (PDF) (in Vietnamese). p. 3. Về các âm Hán Việt, tức cách đọc bắt nguồn từ chữ Hán vào cuối đời Đường.
+^ Shimizu, Masaaki (2015). "A Reconstruction of Ancient Vietnamese Initials Using Chữ Nôm Materials". NINJAL Research Papers. 9: 135. doi:10.15084/00000465. It is also known that Sino-Vietnamese readings were derived from the phonological system of Middle Chinese (MC) (Mineya 1972).
+^ Nguyễn, Hữu Vinh (2009). Tự điển chữ Nôm trích dẫn. Viện Việt học. pp. XV. Mượn âm HV
+^ Shimizu, Masaaki (4 August 2020). "Sino-Vietnamese initials reflected in the phonetic components of 15th-century Nôm characters". Journal of Chinese Writing Systems. 4 (3): 183–195. doi:10.1177/2513850220936774 – via SageJournals. For most CNs, the choice of the phonetic component is based completely on the Sino-Vietnamese (SV) readings (Cách đọc Hán Việt 漢越音) of the Chinese characters, so the creation of CNs must have occurred later than the formation of SV readings (Nguyễn, 1985).
+^ a b Norman, Jerry (1988). Chinese. Cambridge University Press. ISBN 978-0-521-29653-3.
+^ Alves, Mark (2009). Loanwords in Vietnamese. De Gruyter Mouton. ISBN 978-3-11-021843-5.
+^ DeFrancis, John (1977). Colonialism and language policy in Viet Nam. Mouton. ISBN 978-90-279-7643-7.
+^ Xun, Gong (4 March 2020). "Chinese loans in Old Vietnamese with a sesquisyllabic phonology". Journal of Language Relationship. 17 (1–2): 66. doi:10.31826/jlr-2019-171-209. S2CID 212689052. If ⿱亇針 is a case of dấu cá, all the non-Sino-Vietnamese readings, namely găm, kim (and probably ghim) are possible, with no implications on Old Chinese preinitials.
+^ Nguyễn, Quang Hồng (2008). Khái luận văn tự học chữ Nôm (in Vietnamese). NXB Giáo Dục. p. 197. Ví như chữ 畫 âm Hán Việt là "hoạ", âm Việt hoá phi Hán Việt là vẽ,
+^ "Chữ Nôm Structure". Nôm Foundation (in Vietnamese). âm phi Hán Việt
+^ Lê, Văn Quán (1989). Tự học chữ Nôm (in Vietnamese). NXB Khoa học Xã Hội. p. 64. Ở phần phân tích chữ Nôm, còn có trường hợp âm đọc bắt nguồn từ âm Hán Việt cổ hoặc âm Hán Việt Việt hóa, nhưng hiện nay chưa có đẩy đủ cứ liệu, cho nên, chúng tôi tạm xếp các trường hợp đó vào kiểu chữ Nôm đọc chệch âm.
+^ a b Trần, Uyên Thi (2005). "Thử tìm hiểu luật biến âm qua hai bản Nôm" (PDF) (in Vietnamese). p. 4. Giả tá : mượn âm của một chữ Hán đọc trại đi thành âm Nôm. Thí dụ: 牢 lao > sao, 停 đình > dừng, 朗 lãng > rạng.
+^ Shimizu, Masaaki (2015). "A Reconstruction of Ancient Vietnamese Initials Using Chữ Nôm Materials". NINJAL Research Papers. 9: 137. doi:10.15084/00000465. We then search for the stage where the Chữ Nôm reading and the SV reading of its phonetic component are the closest.
+^ Nguyễn, Hữu Vinh (2009). Tự điển chữ Nôm trích dẫn. Viện Việt học. pp. XV. Mượn âm Nôm
+^ Li, Yu (4 November 2019). The Chinese Writing System in Asia: An Interdisciplinary Perspective. Routledge. ISBN 978-1-00-069906-7.
+^ "彌勒真經演音 • Di Lặc chân kinh diễn âm". 1944. p. 8.
+^ "彌勒真經演音 • Di Lặc chân kinh diễn âm". 1944. p. 6.
+^ "彌勒真經演音 • Di Lặc chân kinh diễn âm". 1944. p. 5.
+^ "集案翁潘佩珠 • Tập án ông Phan Bội Châu". 1920. p. 4.
+^ "彌勒真經演音 • Di Lặc chân kinh diễn âm". 1944. p. 7.
+^ "TRUYỆN KIỀU BẢN 1870". 1870. p. 11.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. pp. 18–24. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. pp. 32–58. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. p. 19. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. pp. 18–19. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. p. 22. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. p. 20. ISBN 9786048450243.
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. p. 21. ISBN 9786048450243. Hứa Thận định nghĩa "Lập nên một đầu loại, đồng ý cùng nhận, như chữ 考 khảo, 老 lão".
+^ Nguyễn, Khuê (2020). Tự học Hán văn (in Vietnamese) (10th ed.). NXB Đà Nẵng. pp. 21–22. ISBN 9786048450243.
+^ Trịnh, Khắc Mạnh (11 October 2020). "Chinese character variants in Vietnam: A case study of characters in The Complete Secrets for Buddhist Monks in Practice of Precious Rites". Journal of Chinese Writing Systems. 4 (3): 224. doi:10.1177/2513850220937817. S2CID 222315572. In the past, like Japanese and Korean people, Vietnamese people adopted and used official and variant characters imported from China, but they also created their own variant characters. By analysing the Chinese character variants in the book titled The Complete Secrets for Buddhist Monks in Practice of Precious Rites, we have realised that the number of variants created in Vietnam is double the number of variants adopted from China.
+^ Chan, Eiso; Lee, Collins; Ngô, Thanh Nhàn (2020). "Request to dis-unify U+722B", in UTC Document Register" (PDF). Unicode.
+^ Nguyễn, Tuấn Cường (7 October 2019). "Research of square scripts in Vietnam: An overview and prospects". Journal of Chinese Writing Systems. 3 (3): 6. doi:10.1177/2513850219861167. S2CID 211673682.
+^ Nguyễn, Tuấn Cường (7 October 2019). "Research of square scripts in Vietnam: An overview and prospects". Journal of Chinese Writing Systems. 3 (3): 195. doi:10.1177/2513850219861167. S2CID 211673682. For example, the character Phật/Fó 佛 'Buddha' is written 𠏹 (亻+西+國 = person from western country) or 𫢋 (亻+ 天 = heavenly person), not 𠑵 (西域哲人 = wise person from western region) and 仸 (亻+ 夭 = ogreish person) as it is in Chinese variants.
+^ Trịnh, Khắc Mạnh (11 October 2020). "Chinese character variants in Vietnam: A case study of characters in The Complete Secrets for Buddhist Monks in Practice of Precious Rites". Journal of Chinese Writing Systems. 4 (3): 222. doi:10.1177/2513850220937817. S2CID 222315572. The second variant, "𫢋", occurs 15 times; for example, in the following sentence: "化為𫢋(佛)𬽪(佛)給付" ("Become Buddha, Buddha will entrust immediately" [82b]).
+vteTypes of writing systemsOverview
+History of writing
+Grapheme
+Lists
+Writing systems
+undeciphered
+inventors
+constructed
+Languages by writing system / by first written accounts
+TypesAbjads
+Numerals
+Aramaic
+Hatran
+Arabic
+Elifba
+Egyptian hieroglyphs
+Elymaic
+Hebrew
+Ashuri
+Cursive
+Rashi
+Solitreo
+Tifinagh
+Mandaic
+Manichaean
+Nabataean
+Ancient North Arabian
+Pahlavi
+Book
+Inscriptional
+Inscriptional Parthian
+Psalter
+Pegon
+Phoenician
+Paleo-Hebrew
+Pitman shorthand
+Proto-Sinaitic
+Punic
+Samaritan
+South Arabian
+Zabur
+Musnad
+Sogdian
+Syriac
+ʾEsṭrangēlā
+Serṭā
+Maḏnḥāyā
+Teeline Shorthand
+Ugaritic
+AbugidasBrahmicNorthern
+Bengali–Assamese
+Bhaiksuki
+Brahmi script
+Devanagari
+Dogri
+Gujarati
+Gupta
+Gurmukhi
+Kaithi
+Kalinga
+Khema
+Khojki
+Khudabadi
+Laṇḍā
+Lepcha
+Mahajani
+Marchen
+Meitei
+Modi
+Multani
+Nagari
+Nandinagari
+Nepalese scripts
+Bhujimol
+Golmol
+Himmol
+Kummol
+Kvemmol
+Pachumol
+Pracalit
+Ranjana
+Tamyig
+Tirhuta
+Limbu
+Litumol
+Odia
+Karani
+ʼPhags-pa
+Sharada
+Siddhaṃ
+Soyombo
+Sylheti Nagri
+Takri
+Tibetan
+Uchen
+Umê
+Tocharian
+Zanabazar square
+Southern
+Ahom
+Balinese
+Batak
+Baybayin
+Bhattiprolu
+Buda
+Buhid
+Chakma
+Cham
+Fakkham
+Grantha
+Goykanadi
+Hanunoo
+Javanese
+Kadamba
+Kannada
+Karen
+Kawi
+Khmer
+Khom Thai
+Kulitan
+Lanna
+Langdi
+Lao
+Leke
+Lontara
+Bilang-bilang
+Makasar
+Malayalam
+Old Maldivian
+Dhives Akuru
+Eveyla Akuru
+Mon–Burmese
+Pallava
+Pyu
+Saurashtra
+Shan
+Sinhala
+Sukhothai
+Sundanese
+Old Sundanese
+Tagbanwa
+Tai Le
+New Tai Lue
+Tai Noi
+Tai Tham
+Tai Viet
+Lai Tay
+Tamil
+Tamil-Brahmi
+Tanchangya
+Telugu
+Thai
+Tigalari
+Ulu scripts
+Incung
+Lampung
+Lembak
+Ogan
+Pasemah
+Rejang
+Serawai
+Vatteluttu
+Kolezhuthu
+Malayanma
+Others
+Bharati
+Boyd's syllabic shorthand
+Canadian syllabics
+Blackfoot
+Déné syllabics
+Dham
+Fox I
+Geʽez
+Gunjala Gondi
+Japanese Braille
+Sarati
+Jenticha
+Kharosthi
+Mandombe
+Masaram Gondi
+Meroitic
+Miao
+Mwangwego
+Pahawh Hmong
+Sorang Sompeng
+Tengwar
+Thaana
+Thomas Natural Shorthand
+Warang Citi
+Rma
+AlphabetsLinear
+Adlam
+Ariyaka
+Armenian
+Avestan
+Pazend
+Avoiuli
+Bassa Vah
+Carian
+Caucasian Albanian
+Cirth
+Coelbren
+Coorgi–Cox alphabet
+Coptic
+Cyrillic
+Serbian
+Early
+Deseret
+Duployan shorthand
+Chinook
+Eclectic shorthand
+Elbasan
+Enochian
+Etruscan
+Formosan
+Fox II
+Fraser
+Gabelsberger shorthand
+Gadabuursi
+Garay alphabet
+Georgian
+Asomtavruli
+Nuskhuri
+Mkhedruli
+Veso Bey
+Glagolitic
+Gothic
+Gregg shorthand
+Greek (Archaic)
+Greco-Iberian alphabet
+Hangul
+Hanifi
+Hurûf-ı munfasıla
+Sunuwar
+Kaddare
+Kayah Li
+Klingon
+Latin
+Beneventan
+Blackletter
+Carolingian minuscule
+Fraktur
+Gaelic
+Insular
+IPA
+Kurrent
+Merovingian
+Sigla
+Sütterlin
+Tironian notes
+Visigothic
+Luo
+Lycian
+Lydian
+Manchu
+Medefaidrin
+Molodtsov
+Mru
+Mundari Bani
+N'Ko
+Ogham
+Ol Chiki
+Old Hungarian
+Old Italic
+Old Permic
+Orkhon
+Old Uyghur
+Mongolian
+Evenki
+Galik alphabet
+Manchu
+Oirat
+Vagindra
+Ol Onal
+Osage
+Osmanya
+Pau Cin Hau
+Phrygian
+Pisidian
+Runic
+Anglo-Saxon
+Cipher
+Dalecarlian
+Elder Futhark
+Younger Futhark
+Gothic
+Marcomannic
+Medieval
+Staveless
+Shavian
+Sidetic
+Sorang Sompeng
+Sunuwar
+Tifinagh
+Todhri
+Tolong Siki
+Vellara
+Visible Speech
+Vithkuqi
+Wancho
+Warang Citi
+Yezidi
+Zaghawa
+Non-linear
+Braille
+Maritime flags
+Telegraph code
+New York Point
+Flag semaphore
+Moon type
+Ideograms
+Adinkra
+Aztec
+Blissymbols
+Dongba
+Ersu Shaba
+Emoji
+Isotype
+Kaidā
+Miꞌkmaw
+Mixtec
+New Epoch Notation Painting
+Nsibidi
+Anishinaabewibii'iganan
+Olmec
+Siglas poveiras
+Testerian
+Yerkish
+Zapotec
+LogogramsChinese family of scriptsChinese characters
+Simplified
+Traditional
+Oracle bone script
+Bronze scripts
+Seal script
+large
+small
+bird-worm
+Hanja
+Kanji
+Chữ Nôm
+Sawndip
+Bowen
+Chinese-influenced
+Jurchen
+Khitan large script
+Sui
+Tangut
+Cuneiform
+Akkadian
+Assyrian
+Elamite
+Hittite
+Luwian
+Sumerian
+Other logosyllabic
+Anatolian
+Bagam
+Cretan
+Isthmian
+Maya
+Proto-Elamite
+Tenevil
+Wiigwaasabak
+Yi (Classical)
+Logoconsonantal
+Demotic
+Hieratic
+Hieroglyphs
+Numerals
+Hindu-Arabic
+Abjad
+Attic (Greek)
+Muisca
+Roman
+Other
+Sitelen Pona
+Semi-syllabariesFull
+Linear Elamite
+Celtiberian
+Iberian
+Northeastern
+Southeastern
+Khom
+Dunging
+Redundant
+Espanca script
+Pahawh Hmong
+Khitan small script
+Southwest Paleohispanic
+Bopomofo
+Quốc Âm Tân Tự
+Sign languages
+ASLwrite
+SignWriting
+si5s
+Stokoe notation
+Syllabaries
+Afaka
+Bamum
+Bété
+Byblos
+Canadian Aboriginal
+Cherokee
+Cypriot
+Cypro-Minoan
+Ditema tsa Dinoko
+Eskayan
+Geba
+Great Lakes Algonquian
+Iban
+Idu
+Kana
+Hiragana
+Katakana
+Man'yōgana
+Hentaigana
+Sōgana
+Jindai moji
+Kikakui
+Kpelle
+Linear B
+Linear Elamite
+Lisu
+Loma
+Nüshu
+Nwagu Aneke script
+Old Persian cuneiform
+Sumerian
+Vai
+Woleai
+Yi
+Yugtun
+vteBraille ⠃⠗⠁⠊⠇⠇⠑Braille cell
+1829 braille
+International uniformity
+ASCII braille
+Unicode braille patterns
+Braille scriptsFrench-ordered
+Albanian
+Azerbaijani
+Cantonese
+Catalan
+Chinese (mainland Mandarin) (largely reassigned)
+Czech
+Dutch
+English (Unified English)
+Esperanto
+French
+German
+Ghanaian
+Guarani
+Hawaiian
+Hungarian
+Iñupiaq
+IPA
+Irish
+Italian
+Latvian
+Lithuanian
+Luxembourgish (extended to 8-dot)
+Maltese
+Māori
+Navajo
+Nigerian
+Philippine
+Polish
+Portuguese
+Romanian
+Samoan
+Slovak
+South African
+Spanish
+Taiwanese Mandarin (largely reassigned)
+Turkish
+Vietnamese
+Welsh
+Yugoslav
+Zambian
+Nordic family
+Estonian
+Faroese
+Icelandic
+Scandinavian
+Danish
+Finnish
+Greenlandic
+Northern Sámi
+Norwegian
+Swedish
+Russian lineage familyi.e. Cyrillic-mediated scripts
+Belarusian
+Bulgarian
+Kazakh
+Kyrgyz
+Mongolian
+Russian
+Tatar
+Ukrainian
+Egyptian lineage familyi.e. Arabic-mediated scripts
+Arabic
+Persian
+Urdu (Pakistan)
+Indian lineage familyi.e. Bharati Braille
+Devanagari (Hindi / Marathi / Nepali)
+Bengali (Bangla / Assamese)
+Gujarati
+Kannada
+Malayalam
+Odia
+Punjabi
+Sinhala
+Tamil
+Telugu
+Urdu (India)
+Other scripts
+Amharic
+Armenian
+Burmese
+Dzongkha (Bhutanese)
+Georgian
+Greek
+Hebrew
+Inuktitut (reassigned vowels)
+Khmer
+Thai and Lao (Japanese vowels)
+Tibetan
+Reordered
+Algerian Braille (obsolete)
+Frequency-based
+American Braille (obsolete)
+Independent
+Chinese semi-syllabaries
+Cantonese
+Mainland Chinese Mandarin
+Taiwanese Mandarin
+Two-cell Chinese (Shuangpin)
+Japanese
+Korean
+Eight-dot
+Luxembourgish
+Kanji
+Gardner–Salinas braille codes (GS8)
+Symbols in braille
+Braille music
+Canadian currency marks
+Computer Braille Code
+Gardner–Salinas braille codes (science; GS8/GS6)
+International Phonetic Alphabet (IPA)
+Nemeth braille code
+Braille technology
+Braille e-book
+Braille embosser
+Braille translator
+Braille watch
+Mountbatten Brailler
+Optical braille recognition
+Perforation
+Perkins Brailler
+Refreshable braille display
+Slate and stylus
+Braigo
+People
+Louis Braille
+Charles Barbier
+Róża Czacka
+Valentin Haüy
+Harris Mowbray
+Thakur Vishva Narain Singh
+Sabriye Tenberken
+William Bell Wait
+Organisations
+Braille Institute of America
+Braille Without Borders
+Japan Braille Library
+National Braille Association
+Blindness organizations
+Schools for the blind
+American Printing House for the Blind
+Other tactile alphabets
+Decapoint
+Moon type
+New York Point
+Night writing
+Vibratese
+Related topics
+Accessible publishing
+Braille literacy
+RoboBraille
+Portals: China Vietnam Language

@@ -1,0 +1,793 @@
+Metro line in Hanoi, Vietnam
+You can help expand this article with text translated from the corresponding article in Vietnamese.  (April 2022) Click [show] for important translation instructions.
+Machine translation, like DeepL or Google Translate, is a useful starting point for translations, but translators must revise errors as necessary and confirm that the translation is accurate, rather than simply copy-pasting machine-translated text into the English Wikipedia.
+Do not translate text that appears unreliable or low-quality. If possible, verify the text with references provided in the foreign-language article.
+You must provide copyright attribution in the edit summary accompanying your translation by providing an interlanguage link to the source of your translation. A model attribution edit summary is Content in this edit is translated from the existing Vietnamese Wikipedia article at [[:vi:Tuyến 3 (Đường sắt đô thị Hà Nội)]]; see its history for attribution.
+You may also add the template {{Translated|vi|Tuyến 3 (Đường sắt đô thị Hà Nội)}} to the talk page.
+For more guidance, see Wikipedia:Translation.
+Hanoi Metro Line 3, also known as the Line Nhổn - Ga Hà Nội, is a medium-capacity rapid transit service of the Hanoi Metro network, operated by Hanoi Metro Company. Colored dark red on transit maps, the line currently runs from Nhổn, a suburb in Bắc Từ Liêm District, west of city center, to its current terminus in Cầu Giấy Bus Interchange, located in Cầu Giấy district. When fully operational, the line will continue eastbound toward Hanoi Station, providing a direct connection to downtown Hanoi and the city's main railway station. The line operates between 5.30 am and 10pm, with headways of 6 minutes during peak hours (7 am - 8.30 am and 4.30 pm to 6pm), and 10 minutes during off-peak hours. All trains on Line 3 operate with a 4-cars formation.
+This line was the first to be built in Hanoi Metro network, starting construction in September 2010 with an expected completion date in late 2016, with a budget of 18 trillion VND (US$1 billion in 2010) However, the project was plagued with delays and budget overrun, total about 34.532 trillion VND (US$1.46 billion) in 2022.
+The line is divided into three segments: The first segment, which runs from Nhổn to Hanoi Station. This segment is 12.5 kilometres (7.8 mi) long, consists of 12 stations in total, with the first 8.5 kilometres (5.3 mi) (between Nhổn and Cầu Giấy) running elevated, while the last 4 kilometres (2.5 mi) (between Cầu Giấy) and Hanoi Station running underground. In addition, there have been plans for a southern extension (second segment), which will run from Hanoi Station to southern district of Hoàng Mai, and a northern extension (third segment) toward Sơn Tây. Currently, only the elevated phase of first segment (between Nhổn and Cầu Giấy) is operational. About 20% of Hanoi's population in 6 districts Ba Đình, Cầu Giấy, Đống Đa, Hoàn Kiếm, Nam Từ Liêm and Bắc Từ Liêm can benefit from this line.
+History
+Initial developments
+Further information: Hanoi Metro
+Line 3 dated back to 1998, when the Vietnamese government approved the 2020 vision Master Plan, which prioritise the building of a rail transit system, with a target to build 5 metro lines. Line 3 was one of the original lines considered in the master plan.
+Two separate preliminary feasibility studies was conducted in 2004 and 2005 with the help of the Asian Development Bank to determine the viability of Line 3.
+Four options were originally considered:
+An elevated metro line running from Nhổn depot to Swedish Embassy on Kim Mã Avenue, then running underground to Hanoi Station;
+An at-grade tramway section between Nhổn and Ringway 3, then an elevated line to Swedish Embassy on Kim Mã Avenue, then running underground to Hanoi Station;
+Similar to option 2, but the at-grade tramway would be converted to a dedicated metro line;
+An at-grade tramway section between Nhổn and to Swedish Embassy on Kim Mã Avenue, then running underground to Hanoi Station.
+Out of all options, options 2 and 3 were eliminated from further consideration due to congestion and performance issues associated with a mixed circulation tramway system. Option 4 was discounted from further consideration because even though it involved a system operating on a partially dedicated route, significant adverse changes to traffic management were required, particularly at intersections and pedestrian crossings and it would have resulted in reduced operating efficiencies and travel times. As a result, option 1, which was forecasted to carry up to 458,000 people daily, was selected as the preferred option.
+The name and location of stations were finalized in the 2009 Final Feasibility Study. Based on this study, fifteen stations were reduced to 12 stations, 8 elevated and 4 underground. A twin bored tunnel concept using tunnel boring machines (TBM) was selected to tunnel 15 to 8 m underground and to utilize the centerline of existing surface roads. Two underground stations, Cát Linh and Văn Miếu, were relocated one block eastward to avoid cultural significant sites.
+Budget
+Beside 276 million euros from the Hanoi city's budget, the project also receives 726 million euros from the four donors - the French government (DGT), French Development Agency (AFD), Asian Development Bank (ADB), and European Investment Bank (EIB).
+Construction progress
+Implementation of the project is delayed by four years compared to the original schedule with completion expected in 2021. As of March 2017, the project has achieved 30% physical progress over the elapsed project life of 9 years. However, the project completion is expected to be delayed to 2027.
+Route
+Elevated section passing over Xuan Thuy road. Visible from left to right are: Chùa Hà, National University, Lê Đức Thọ stations.
+Line 3: Nhổn - Hanoi Station section starts from Nhổn - to National Highway 32 - Cầu Diễn - Mai Dịch - Ring road 3 intersection - Cầu Giấy (ring road 2 intersection) - Kim Mã - Giang Vo - Cát Linh - Quốc Tử Giám and ends at Tran Hung Dao Street, in front of Hanoi Station.
+Stations
+Phase 1
+The 1st phase of Line 3 has 12 stations including 8 elevated stations (Nhổn, Minh Khai, Phú Diễn, Cầu Diễn, Lê Đức Thọ, Vietnam National University, Chùa Hà, Cầu Giấy) and 4 underground stations (Kim Mã, Cát Linh, Văn Miếu, Hanoi Station), with concourse level, elevators and lifts. The railway platform is 109 metres (358 ft) long.
+Stationsymbol
+Station name
+Metro transfers
+Distance between stations
+Total distance
+Location
+English
+Vietnamese
+Ward/Commune
+T3S01
+Nhon
+Nhổn
+(planned)
+0 km (0 mi)
+0 km(0 mi)
+Between Tây Tựu and Xuân Phương
+T3S02
+Minh Khai
+Minh Khai
+1.129 km (0.702 mi)
+1.129 km(0.702 mi)
+Between Phú Diễn and Xuân Phương
+T3S03
+Phu Dien
+Phú Diễn
+(planned)
+1.174 km (0.729 mi)
+2.303 km(1.431 mi)
+T3S04
+Cau Dien
+Cầu Diễn
+0.831 km (0.516 mi)
+3.134 km(1.947 mi)
+Between Phú Diễn and Từ Liêm
+T3S05
+Le Duc Tho
+Lê Đức Thọ
+1.125 km (0.699 mi)
+4.259 km(2.646 mi)
+T3S06
+National University
+Đại học Quốc Gia
+(planned)
+1.03 km (0.64 mi)
+5.289 km(3.286 mi)
+Cầu Giấy
+T3S07
+Chua Ha
+Chùa Hà
+(planned)
+1.225 km (0.761 mi)
+6.514 km(4.048 mi)
+T3S08
+Cau Giay
+Cầu Giấy
+1.165 km (0.724 mi)
+7.679 km(4.772 mi)
+Between Giảng Võ and Láng
+T3S09
+Kim Ma
+Kim Mã
+(planned)
+1.198 km (0.744 mi)
+8.877 km(5.516 mi)
+Giảng Võ
+T3S10
+Cat Linh
+Cát Linh
+1.52 km (0.94 mi)
+10.397 km(6.460 mi)
+Ô Chợ Dừa
+T3S11
+Van Mieu
+Văn Miếu
+0.871 km (0.541 mi)
+11.268 km(7.002 mi)
+Văn Miếu - Quốc Tử Giám
+T3S12
+Ha Noi
+Hà Nội
+(planned)
+0.701 km (0.436 mi)
+11.969 km(7.437 mi)
+Cửa Nam
+Cau Giay station
+Chua Ha station
+Lê Đức Thọ station
+National University station
+Nhổn Station
+Phase 2
+The 2nd phase of Line 3 will have 7 more stations (Hàng Bài, Trần Thánh Tông, Kim Ngưu, Mai Động, Tân Mai, Tam Trinh, Yên Sở) all being completely underground with 1 depot located near Yên Sở Pumping Station. This section is 8786 m long (8.13 km underground, the remaining is for tunnel and on ground).
+Stationsymbol
+Station name
+Metro transfers
+Distance between stations
+Total distance from S01
+Location
+English
+Vietnamese
+Ward
+T3S13
+Hang Bai
+Hàng Bài
+(connects with Trần Hưng Đạo)(planned)
+0.657 km (0.408 mi)
+12.626 km(7.845 mi)
+Cửa Nam
+T3S14
+Tran Thanh Tong
+Trần Thánh Tông
+1.232 km (0.766 mi)
+13.858 km(8.611 mi)
+Hai Bà Trưng
+Phạm Đình Hổ
+T3S15
+Kim Nguu
+Kim Ngưu
+0.981 km (0.610 mi)
+14.839 km(9.221 mi)
+Thanh Lương
+T3S16
+Mai Dong
+Mai Động
+1.193 km (0.741 mi)
+16.032 km(9.962 mi)
+Hoàng Mai
+Mai Động
+T3S17
+Tan Mai
+Tân Mai
+(planned)
+1.353 km (0.841 mi)
+17.385 km(10.803 mi)
+Hoàng Văn Thụ
+T3S18
+Tam Trinh
+Tam Trinh
+1.443 km (0.897 mi)
+18.828 km(11.699 mi)
+Yên Sở
+T3S19
+Yen So
+Yên Sở
+0.869 km (0.540 mi)
+19.697 km(12.239 mi)
+Fares
+Beginning from Aug. 1st 2025, Line 3's fares are as follows:
+Single journey ticket fares (unit: thousand VND)
+Stations
+Nhổn
+Minh Khai
+Phú Diễn
+Cầu Diễn
+Lê Đức Thọ
+Nat'l University
+Chùa Hà
+Cầu Giấy
+Nhổn
+9
+10
+11
+12
+13
+14
+15
+Minh Khai
+9
+9
+10
+11
+12
+13
+14
+Phú Diễn
+10
+9
+9
+10
+11
+12
+13
+Cầu Diễn
+11
+10
+9
+9
+10
+11
+12
+Lê Đức Thọ
+12
+11
+10
+9
+9
+10
+11
+Nat'l University
+13
+12
+11
+10
+9
+9
+10
+Chùa Hà
+14
+13
+12
+11
+10
+9
+9
+Cầu Giấy
+15
+14
+13
+12
+11
+10
+9
+Other tickets
+Ticket types
+Price
+Welfare ticket (for people with free bus passes)
+Free of charge
+There are also timed tickets ranging from 1 day to 12 months.
+Timed tickets
+Duration\Price
+Students, workers
+Normal passenger
+Day ticket
+40.000 VND/ticket
+Week ticket
+160.000 VND/ticket
+1-month ticket
+140.000 VND/ticket
+280.000 VND/ticket
+2-month ticket
+270.000 VND/ticket
+550.000 VND/ticket
+3-month ticket
+410.000 VND/ticket
+820.000 VND/ticket
+4-month ticket
+535.000 VND/ticket
+1.075.000 VND/ticket
+5-month ticket
+670.000 VND/ticket
+1.345.000 VND/ticket
+6-month ticket
+805.000 VND/ticket
+1.615.000 VND/ticket
+7-month ticket
+920.000 VND/ticket
+1.840.000 VND/ticket
+8-month ticket
+1.050.000 VND/ticket
+2.105.000 VND/ticket
+9-month ticket
+1.185.000 VND/ticket
+2.367.000 VND/ticket
+10-month ticket
+1.315.000 VND/ticket
+2.630.000 VND/ticket
+11-month ticket
+1.450.000 VND/ticket
+2.895.000 VND/ticket
+12-month ticket
+1.580.000 VND/ticket
+3.158.000 VND/ticket
+Social and environmental impacts
+Land acquisition and resettlement: To transform Hanoi's transport system, the government may acquire some land along segments of the line, and around Nhon depot. A Resettlement Plan has been prepared and updated for the project, which is consistent with the Asian Development Bank's Safeguards Policy Statement, and the updated Resettlement and Compensation Policies of the government of Vietnam.
+Environmental management: The development of the line involves significant construction works, which can generate adverse environmental impacts. These have been assessed in an international standard environmental impact assessment. The most significant impacts affecting Hanoi citizens during construction may include excessive dust and noise, traffic disturbances, and the relocation of mature trees along the metro alignment. All contractors have developed and are implementing robust environmental management plans and engineering solutions to minimize environmental impacts, and respond to any event. Overall, environmental benefits including improved air quality, reduced greenhouse gas emission and enhanced community health and safety will significantly outweigh the adverse environmental impacts.
+See also
+Trains portalVietnam portalTransport portal
+Hanoi Metro Line 2A
+Transport in Vietnam
+HCMC Metro
+Megaproject
+Hanoi Metro
+References
+^ (Phase 1)
+^
+Hanoi (once Phase 1 is complete)
+^ 12 once Phase 1 is complete
+^ "French consortium to deliver Hanoi Metro Line 3". Archived from the original on 2018-05-27. Retrieved 2017-05-23.
+^ "Hà Nội leader wants Nhổn-Hà Nội Station metro to start commercial operations from August 8". 2024-08-06. Retrieved 2024-08-07.
+^ "Trải nghiệm metro Nhổn - ga Hà Nội: Khởi hành, dừng hơi 'giật cục', ban quản lý nói gì?" (in Vietnamese). 2024-08-07. Retrieved 2024-08-08.
+^ "Khởi công xây dựng tuyến Metro Nhổn - Ga Hà Nội - Hasitec .,JSC". hasitec.com.vn. Retrieved 2024-08-07.
+^ "Ha Noi Metro Rail System Project (Line 3: Nhon-Ha Noi Station Section)". 10 December 2015.
+^ Tú -, Anh (2024-05-16). "Chuẩn bị đầu tư metro đi ngầm gần như hoàn toàn, tuyến số 3 đoạn ga Hà Nội - Hoàng Mai". Nhịp sống kinh tế Việt Nam & Thế giới (in Vietnamese). Retrieved 2024-08-07.
+^ thuvienphapluat.vn (2022-07-14). "Quyết định 108/1998/QĐ-TTg phê duyệt điều chỉnh quy hoạch chung Thủ đô Hà Nội đến năm 2020". THƯ VIỆN PHÁP LUẬT. Retrieved 2024-08-07.
+^ ADB (December 2006). "Preparing the Hanoi Metro Rail System Project - Technical Assistance Report" (PDF). Asian Development Bank. Archived (PDF) from the original on August 7, 2024. Retrieved August 7, 2024.
+^ ADB. "Economic Analysis: Hanoi Metro Line 3" (PDF). Asian Development Bank. Archived (PDF) from the original on June 5, 2023. Retrieved August 7, 2024.
+^ a b ADB (August 2010). "Ha Noi Pilot Metro Light Metro Line, section Nhon - Ha Noi Railway Station (MRT3): Environmental Assessment Report (Draft)" (PDF). Asian Development Bank. Archived (PDF) from the original on June 4, 2023. Retrieved August 7, 2024.
+^ "Financing of metro line 3: Nhổn - Hanoi Station section". Asian Development Bank. 10 December 2015.
+^ "Sluggish Hanoi metro defers Line 3 launch to 2023".
+^ "Đường sắt trên cao Nhổn - ga Hà Nội dự kiến khai thác khi nào?" [When is the Nhon-Hanoi station elevated railway expected to operate?]. VOV.VN (in Vietnamese). 2023-09-20. Retrieved 2024-05-21.
+^ "Hiện trạng đường sắt Nhổn - Ga Hà Nội lùi tiến độ hoàn thành vào năm 2027" [Current status of Nhon - Hanoi Railway Station delayed completion to 2027]. Archived from the original on 2023-11-24. Retrieved 2023-11-24.
+^ TUOI TRE ONLINE (2024-01-26). "Tháng 6-2024 chạy tuyến metro Nhổn - ga Hà Nội sau gần 14 năm" [In June 2024, the Nhổn–Hanoi station metro line will run after nearly 14 years]. TUOI TRE ONLINE (in Vietnamese). Retrieved 2024-05-22.
+^ hanoimoi.vn (2023-09-03). "Khám phá các nhà ga trên cao tuyến Metro Nhổn - ga Hà Nội" [Explore elevated stations on Metro Nhổn–Hanoi station]. hanoimoi.vn (in Vietnamese). Retrieved 2024-05-22.
+^ "List of Line 3 stations, their locations, distance and construction progress (in Đề xuất cấp giấy phép môi trường cho metro Nhổn - ga Hà Nội)" [Proposal to issue an environmental permit for Nhon - Hanoi station metro line]. dantri.com.vn - image provided by Ministry of Natural Resources and Environment (in Vietnamese). 2024-07-17. Retrieved 2024-07-17.
+^ "Đề xuất phê duyệt dự án tuyến Metro ga Hà Nội - Hoàng Mai". tapchicongthuong.vn (in Vietnamese). 2024-09-19. Retrieved 2024-09-23.
+^ https://cafefcdn.com/203337114487263232/2025/7/7/photo-1751861976764-17518619769861878671841.png [bare URL image file]
+^ https://cafefcdn.com/203337114487263232/2025/7/7/photo-1751861983608-17518619838232046093003.png [bare URL image file]
+External links
+Media related to Line 3, Hanoi Metro at Wikimedia Commons
+Cầu Diễn Station
+Cầu Giấy Station
+Kim Mã Station
+Minh Khai Station
+Văn Miếu Station
+vteRapid transit in Vietnam Hanoi MetroOpen
+Line 2A
+Line 3 (Nhổn ~ Cầu Giấy)
+Under construction
+Line 3 (Cầu Giấy ~ Hanoi)
+Planned or under planning
+Line 1
+Line 2
+Line 2A (extension to Xuân Mai)
+Line 3 (Trôi ~ Nhổn, Hanoi ~ Hoàng Mai)
+Line 4
+Line 5
+Line 6
+Line 7
+Line 8
+Line 9
+HCMC MetroOpen
+L1 Line 1 (Bến Thành ~ Suối Tiên)
+Under construction
+L2 Line 2 (Bến Thành ~ Tham Lương)
+Planned, under planning, or cancelled
+L1 Line 1 (An Hạ ~ Bến Thành)
+L2 Line 2 (Sông Tắc ~ Thủ Thiêm ~ Bến Thành, Tham Lương ~ An Sương ~ Củ Chi)
+L3 Line 3
+L3A Line 3A
+L3B Line 3B
+L4 Line 4
+L4B Line 4B
+L5 Line 5
+L6 Line 6
+L7 Line 7
+L8 Line 8
+L9 Line 9
+L10 Line 10
+T Tramway
+M2 Monorail 2
+M3 Monorail 3
+Bus
+Hanoi BRT
+Strikethrough: Cancelled
+vteTransport in VietnamGovernment
+Ministry of Transport
+Vietnam Railways
+Civil Aviation Authority
+Inland Waterways Administration
+Road
+AH1
+National Routes
+1
+8
+9
+13
+22
+30
+51
+91
+Other National Routes
+1B
+1C
+1D
+1K
+10
+12
+12A
+12B
+13
+14
+14B
+14C
+14D
+14E
+15
+16
+18
+18C
+19
+2
+20
+21A
+21B
+22
+22B
+23
+24
+24B
+25
+26
+27
+27B
+279
+28
+29
+2A
+2B
+2C
+3
+30
+31
+32
+32B
+32C
+34
+37
+38
+38B
+39A
+39B
+3B
+4
+43
+45
+46A
+46B
+47
+48A
+48C
+49
+4A
+4B
+4C
+4D
+4E
+50
+51
+52
+53
+54
+55
+56
+57
+5A
+5B
+6
+60
+61
+61B
+62
+63
+70
+71
+7A
+7B
+8
+80
+91
+91B
+9A
+9B
+N1
+Provincial Routes
+188
+703
+723
+725
+741
+743
+744
+745
+188
+838
+839
+630
+631
+637
+Ho Chi Minh Highway
+Ho Chi Minh trail
+Mountain passes
+Hải Vân Pass
+Mụ Giạ Pass
+Ngang Pass
+Tunnels
+Hải Vân
+Thủ Thiêm
+North–South Expressway East (Hanoi–Ninh Binh Expressway, Ho Chi Minh City–Long Thanh–Dau Giay)
+Hanoi–Haiphong Expressway
+Hanoi–Lao Cai Expressway
+Hanoi–Thai Nguyen Expressway
+Vehicle registration plates
+Rail
+History
+Vietnam Railways
+Lines
+North–South railway
+Haiphong–Hanoi–Lao Cai
+Hanoi–Đồng Đăng railway
+Hanoi–Quán Triều railway
+Kép–Hạ Long railway
+[Da Lat–Thap Cham railway]]
+Saigon–Lộc Ninh railway
+North–South express railway
+Hanoi Metro
+HCMC Metro
+Locomotives
+Stations
+WaterPorts
+Bến Thủy
+Cam Ranh Bay
+Da Nang
+Haiphong
+Hon La
+Saigon
+Thị Nại
+Vân Phong
+Vũng Tàu
+Canals
+Vĩnh Tế Canal
+Industry
+Shipping industry
+Vietnam Inland Waterways Administration
+Vietnam Maritime University
+Vinashin
+Vinalines
+AviationMajor airlines
+Vietnam Airlines
+Pacific Airlines
+Vietnam Air Services Company
+Air Mekong
+Trai Thien Air Cargo
+Northern Service Flight Company
+Southern Service Flight Company
+VietJet Air
+Air Vietnam
+Indochina Airlines
+Airports
+Can Tho (VCA)
+Da Lat-Lien Khuong (DLI)
+Da Nang (DAD)
+Hai Phong-Cat Bi (HPH)
+Hanoi-Noi Bai (HAN)
+Ho Chi Minh City-Tan Son Nhat (SGN)
+Hue (HUI)
+Nha Trang-Cam Ranh (CXR)
+Tam Ky-Chu Lai (VCL)
+Ho Chi Minh City-Long Thanh
+Industry
+Civil Aviation Authority
+Aircraft
+VNS-41
+Other topics
+Transport by city
+Bridges
+Tunnels
+Disasters
+Category
+Economy
+Telecommunications
+vteUrban rail transit in Southeast AsiaAnnual Ridershipsby cities1 billion or more
+Singapore
+500 million – 999 million
+Bangkok
+100 million – 499 million
+Jakarta
+Kuala Lumpur
+Metro Manila
+50 million – 99 million—
+10 million – 49 million
+Bandung
+Surabaya
+Hanoi
+Ho Chi Minh City
+Yogyakarta (Surakarta)
+5 million – 9.9 million
+Seberang Perai (Ipoh)
+1 million – 4.9 million
+Palembang
+Cilegon (Serang)
+Medan
+Johor Bahru
+Yangon
+Padang
+IndonesiaJava
+Greater Jakarta Integrated Mass Transit System
+Greater Jakarta Commuter
+Jakarta MRT
+M2
+2B
+Jakarta LRT
+3
+Jabodebek LRT
+Bogor
+Grogol
+Senayan
+SHIA Skytrain
+SHIA ARS
+Merak Commuter
+Whoosh HSR
+KCJB Feeder
+KCJB
+Greater Bandung Commuter
+Bandung
+Walahar
+Garut
+Yogyakarta-Solo Commuter
+Adisumarmo ARS
+YIA ARS
+Surakarta Railbus
+Greater Semarang Commuter
+Greater Surabaya Commuter
+Sumatra
+Aceh Commuter
+Palembang LRT
+Kualanamu ARS
+A
+Greater Medan Commuter
+Minangkabau Express
+Padang Commuter
+Medan LRT
+Batang Kuis
+Lau Cih
+Cemara
+Lesser Sunda Islands
+Bali Urban Subway
+Cemagi
+Nusa Dua
+Sanur
+Ubud
+Laos
+Boten–Vientiane railway
+MalaysiaPeninsular Malaysia
+Klang Valley Integrated Transit System
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+KLIA Aerotrain
+ETS
+RTS
+ECR
+HSR
+KTM Komuter Northern Sector
+1
+2
+KTM Shuttle Tebrau
+Rapid Penang LRT
+MTL
+TTL
+Penang Hill Railway
+KTM Komuter Southern Sector
+1
+2
+3
+East Malaysia
+Kota Kinabalu
+LRT
+Monorail
+Kuching Urban Transportation System
+Myanmar
+Yangon Circular Railway
+Mandalay Circular Railway
+Yangon Urban Mass Rapid Transit
+PhilippinesLuzon
+Greater Capital Region Railway System
+Manila LRT
+Line 1
+Line 2
+Line 6
+Manila MRT
+Line 3
+Line 4
+Line 5  (cancelled)
+Line 7
+Line 8
+Line 9
+Line 10
+Line 11
+Philippine National Railways
+Metro Commuter
+NSCR
+NECL
+North Main Line
+South Main Line
+SkyTrain
+Visayas
+Cebu Monorail
+Cebu Urban Mass Rapid Transit
+Mindanao
+Davao People Mover
+Singapore
+Singapore MRT
+NSL
+EWL
+NEL
+CCL
+DTL
+TEL
+JRL
+CRL
+Singapore LRT
+BPLRT
+SKLRT
+PGLRT
+Changi Airport Skytrain
+Sentosa Express
+RTS
+ThailandBangkok Metropolitan
+Mass Rapid Transit Master Plan
+BTS
+Silom
+Sukhumvit
+Gold
+MRT
+Blue
+Purple
+Yellow
+Pink
+Orange
+Brown
+Grey
+Light Blue
+Silver
+SRTET
+ARL
+Light Red
+Dark Red
+APM
+Suvarnabhumi
+Don Mueang
+Utapao
+HSR
+Eastern
+Northeastern
+Northern
+Southern
+Provincial
+Chiang Mai LRT
+Hat Yai Monorail
+Khon Kaen LRT
+Nakhon Ratchasima LRT
+Pattaya Monorail
+Phitsanulok Tram
+Phuket Island LRT
+Vietnam
+Hanoi Metro
+Line 2A
+Line 3
+HCMC Metro
+1 Line 1
+North-South HSR
+Note: Under construction & planned lines are in Italics
